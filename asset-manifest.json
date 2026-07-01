@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Proj_HITW/static/css/main.bd377e71.css",
+    "main.js": "/Proj_HITW/static/js/main.95d8b4f2.js",
+    "static/js/453.01c1fae0.chunk.js": "/Proj_HITW/static/js/453.01c1fae0.chunk.js",
+    "index.html": "/Proj_HITW/index.html",
+    "main.bd377e71.css.map": "/Proj_HITW/static/css/main.bd377e71.css.map",
+    "main.95d8b4f2.js.map": "/Proj_HITW/static/js/main.95d8b4f2.js.map",
+    "453.01c1fae0.chunk.js.map": "/Proj_HITW/static/js/453.01c1fae0.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bd377e71.css",
+    "static/js/main.95d8b4f2.js"
+  ]
+}
